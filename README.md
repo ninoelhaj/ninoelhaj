@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profil.svg" alt="SK8RT : en-tête, mains gantées de rouge, ruban doré, projets Paperasse et Crochetage, Script kiddies, Ko-fi, avec un mille-pattes qui parcourt toute la page" width="100%">
+  <img src="assets/profil.svg" alt="SK8RT : en-tête, mains gantées de rouge, ruban doré, projets Paperasse, Crochetage et Yabujin, Script kiddies, Ko-fi, avec un mille-pattes qui parcourt toute la page" width="100%">
 </p>
 
 <p align="center">
